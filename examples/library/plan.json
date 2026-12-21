@@ -1,0 +1,13 @@
+{
+  "encoding": "utf-8-sig",
+  "header_row": 1,
+  "approved": false,
+  "include_approved_parents": true,
+  "approved_relationships": [{"child": "Bird Library", "parent": "Library"}],
+  "columns": [
+    {"source": "Places", "group": "Campus Places", "list": "Locations and Objects"},
+    {"source": "Buildings", "group": "Campus Places", "list": "Buildings", "parent_source": "Places"}
+  ],
+  "clusters": [{"name": "Campus Places", "lists": ["Locations and Objects", "Buildings"], "approved": false}],
+  "review_notes": ["The example parent relationship is approved, but this source and cluster proposal still require review."]
+}

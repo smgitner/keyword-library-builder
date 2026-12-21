@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keyword Library Builder"
+  short_description: "Guide managers from keyword lists to reviewed clusters"
+  default_prompt: "Use $keyword-library-builder to inspect my keywords, ask one question at a time, and help me review reusable lists and photographer clusters before preparing a master."
