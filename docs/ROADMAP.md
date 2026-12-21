@@ -8,7 +8,9 @@
 - [x] Prepare cluster recipes and explicit approved-parent export suggestions in a separate delivery plan.
 - [x] Include README, documentation index, how-to instructions, ecosystem links and public examples.
 - [x] Pass 14 dependency-free tests, including clean Python execution and an extracted ZIP. Verify the real Syracuse source separately: 480 original occurrences, 73 flagged occurrences, eight unapproved cluster proposals and no master before source approval.
-- [ ] Commit, push and verify the standalone GitHub repository and description.
+- [x] Commit, push and verify https://github.com/smgitner/keyword-library-builder on main, including the README, ecosystem description and BPS Tools homepage link.
+- [x] Register the standalone project in DevGlow with its dependency-free verification command.
+- [x] Install the self-contained skill locally and build a shareable ZIP without CMS dependencies.
 
 ## Interoperability
 
