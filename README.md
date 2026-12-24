@@ -13,6 +13,7 @@ Bring the material you already have: a long list, a category spreadsheet, severa
 | [Keyword Injector CMS](https://browserprostudio.com/keyword-injector-cms/) | The manager's authority for the approved vocabulary, lists, clusters, draft review, and published releases. [Open the CMS](https://keywordinjector.browserprostudio.com/). |
 | Keyword Injector | The photographer's keywording application. A photographer selects a cluster to find a relevant selection from the same approved master vocabulary. |
 | [ImageBrowserPro](https://browserprostudio.com/imagebrowserpro/) | The photo workflow application in the ecosystem. Approved vocabulary can support its keyword/plugin workflow through the CMS's supported export and connection paths. See [ImageBrowserPro documentation](https://docs.imagebrowserpro.com/). |
+| [MediaBrowserPro](https://mbp.thenewshouse.com/) | The web DAM in the ecosystem. A workspace administrator connects it to the CMS with a one-time code and syncs the published vocabulary; editors then keyword images from **Approved keywords · Keyword Injector** on the asset page. Clusters, approved parents and policy come from the CMS; MediaBrowserPro never authors terms. |
 
 The goal is **one approved master library**, organized into clusters that make keyword selection easier. A cluster references reusable lists; the lists offer keywords. The skill prepares review material and settings for the CMS. It does not create a second authority or publish a feed independently.
 
@@ -24,6 +25,7 @@ flowchart LR
     D --> E[One approved master library]
     E --> F[Keyword Injector]
     E --> G[Supported ImageBrowserPro workflow]
+    E --> H[MediaBrowserPro asset keywording]
 ```
 
 ## What the skill does

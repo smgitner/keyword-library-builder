@@ -17,5 +17,7 @@
 - [ ] Verify the standalone output against the intended live CMS workspace with manager-approved data.
 - [ ] Apply confirmed cluster and export settings through supported CMS controls and inspect a whole-vocabulary export.
 - [ ] Verify actual Keyword Injector and relevant ImageBrowserPro/plugin behavior, including approved parent inclusion.
+- [x] MediaBrowserPro reads the same published vocabulary for asset keywording (clusters, `leaf+ancestors` parents, policy), implemented and unit-tested on its `feature/keyword-injector-asset-keywording` branch.
+- [ ] Verify MediaBrowserPro keywording against a live published CMS release in a deployed workspace.
 - [ ] Exercise the guided interview in a fresh Claude session.
 - [ ] Add a supported delivery-plan import integration if desired; the current CMS source-review screen does not import that plan automatically.
